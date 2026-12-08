@@ -1,6 +1,6 @@
 {
   "name": "korean-ip-intel",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "IP 주소의 평판과 위험 신호를 통합 조회하는 Node.js 라이브러리 | Unified IP address reputation and risk signal lookup.",
   "keywords": [
     "korean",
